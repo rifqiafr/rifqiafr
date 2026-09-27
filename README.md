@@ -1,87 +1,90 @@
-# 🌌 Welcome to My Corner of the Digital Universe
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=muhamadiqbal073&label=Profile%20views&color=0e75b6&style=flat" alt="muhamadiqbal073" /> </p
+<div align="center">
 
-**Hi there, I'm Muhamad Rifqi Afriansyah!** 👋  
-I’m a **Machine Learning Enthusiast**, **Deep Learning Explorer**, and **Data Science Practitioner**. Welcome to my **digital workshop** where curiosity meets code and data becomes **insightful art**. 🚀✨
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=1E75FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Rifqi+%F0%9F%91%8B;Web+Programmer;Machine+Learning+Enthusiast;Student+%40+Universitas+Bengkulu" alt="Typing SVG" />
 
-> "Learning never exhausts the mind."  
-> — Leonardo da Vinci
+<img src="https://komarev.com/ghpvc/?username=rifqiafr&label=Profile%20Views&color=1e75ff&style=flat-square" alt="profile views" />
+<img src="https://img.shields.io/github/followers/rifqiafr?label=Followers&style=flat-square&color=1e75ff" alt="followers" />
 
----
+</div>
 
-## 🔬 About Me: Crafting Intelligence with Data
+<br>
 
-I'm passionate about using data and machine learning to **solve real-world problems** and to **discover hidden patterns** in the chaos of information. Here’s a glimpse into what drives me:
+## 👨‍💻 About Me
 
-- **👨‍💻 The Problem Solver**: I create, I learn, and I share. My ultimate goal is to **develop innovative solutions** that have a meaningful impact.
-- **🧠 Machine Learning & Deep Learning**: I explore and implement a wide range of models—from **neural networks** to **tree-based algorithms**—constantly seeking ways to make data more **predictive and actionable**.
-- **🎨 Creative Coder**: I enjoy working on engaging visualizations, turning complex results into meaningful stories.
+I'm **Muhamad Rifqi Afriansyah (G1A021023)** — currently building my skills in **web programming** and stepping into **machine learning**. Most of my public repos right now come from coursework and group projects, and I'm actively expanding into data science and ML as I keep learning.
 
-**🌱 Current Journey**  
-- 🌌 Enhancing my skills in **Computer Vision** and **Natural Language Processing**.
-- 🤖 Experimenting with **transformer architectures** and generative models.
-- 🔍 Diving deeper into **unsupervised learning** and **anomaly detection**.
+- 🎓 Student — coursework repos in web programming & applied statistics
+- 💻 Comfortable with **HTML, CSS, PHP** for web projects
+- 📊 Starting to work with **Jupyter Notebook / Python** for statistics and data analysis
+- 🌱 Currently learning **Machine Learning** fundamentals to go further than coursework
+- 📦 42 public repositories and counting
 
----
+<br>
 
-## 🛠️ Technologies I Use
+## 🧰 Tech Stack
 
-### 🌐 Languages of Choice
-- **Python**: My primary language for data science and machine learning—versatile, powerful, and full of great libraries.
-- **HTML & CSS**: To bring a bit of creative flair and visualization for projects.
-- **JavaScript**: Sometimes for visualizations with tools like **D3.js**.
+<div align="center">
 
-### 🛠️ Technologies I Work With
-- **Machine Learning**: Scikit-Learn, XGBoost, CatBoost
-- **Deep Learning**: TensorFlow, Keras, PyTorch
-- **Data Visualization**: Matplotlib, Seaborn, Plotly, D3.js
-- **Tools & Platforms**: Jupyter Notebook, Google Colab, Streamlit (for deploying ML apps)
+<img src="https://skillicons.dev/icons?i=html,css,php,python,js,jupyter,git,github&theme=dark" alt="skills" />
 
----
+</div>
 
-## 🌱 What I'm Currently Working On
+Based on my actual repos: **HTML, CSS, PHP** for web development coursework, and **Jupyter Notebook / Python** for statistics and data work. I'm layering **Scikit-Learn, TensorFlow/Keras, PyTorch** on top of this as I move deeper into ML.
 
-I'm currently diving deep into building my understanding of:
+<br>
 
-- **Machine Learning Models**: Learning everything from **linear regressions** to more advanced **neural networks**.
-- **Deep Learning for Computer Vision**: Experimenting with CNNs (Convolutional Neural Networks) to analyze and classify images.
-- **Natural Language Processing**: Understanding how to work with text data using NLP tools, such as **transformer-based models**.
+## 📌 Featured Repositories
 
-Although I don’t have specific projects to showcase yet, I'm continuously learning and experimenting. I often work through **challenges**, **Kaggle competitions**, and **research papers** to improve my skills. Stay tuned—there will be exciting things here soon!
+| Repo | Description | Language |
+|---|---|---|
+| [Tugas-Statistika-Terapan](https://github.com/rifqiafr/Tugas-Statistika-Terapan) | Applied Statistics coursework (group project) | Jupyter Notebook |
+| [TubesPemrogramanWeb-CRUD](https://github.com/rifqiafr/TubesPemrogramanWeb-CRUD) | Web Programming final project — CRUD app | CSS |
+| [Tugas-PW4](https://github.com/rifqiafr/Tugas-PW4) | Web Programming assignment | PHP |
+| [TugasLaporan-PW-3](https://github.com/rifqiafr/TugasLaporan-PW-3) | Web Programming report/assignment | HTML |
+| [BiodataDiri](https://github.com/rifqiafr/BiodataDiri) | Personal biodata web page | HTML |
 
----
+<sub>Pulled from your GitHub's pinned/popular repos — let me know if you'd rather feature different ones.</sub>
 
-## 🛰️ My GitHub in Motion
+<br>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rifqiafr&theme=github_dark" alt="GitHub Summary" width="820">
-</p>
+## 🌱 Where I'm Headed
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rifqiafr&bg_color=0f2d3d&color=1e75ff&line=00bfff&point=1adbce&area=true&hide_border=true" alt="GitHub Contribution Graph" width="820">
-</p>
+- [x] Web programming coursework (HTML, CSS, PHP)
+- [x] Intro to statistics with Jupyter/Python
+- [ ] Core ML libraries (Scikit-Learn, XGBoost)
+- [ ] Deep learning (TensorFlow, PyTorch)
+- [ ] First end-to-end ML project of my own
+- [ ] Kaggle competitions
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rifqiafr&theme=onestar&no-frame=true&row=1&column=6" alt="GitHub Trophies">
-</p>
+<br>
 
----
+## 📊 GitHub Stats
 
-## 🌍 Let's Connect
+<div align="center">
 
-- [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rifqiafrnsyah/) - A peek into my life and behind-the-scenes of my learning journey. <br>
-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrifqiaf/) - Professional insights, collaborations, and networking opportunities. <br>
-- [![GitHub](https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=github&logoColor=white)](https://github.com/rifqiafr) - Follow along my journey and keep an eye on upcoming projects!
+<img src="https://github-readme-stats.vercel.app/api?username=rifqiafr&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rifqiafr&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="top languages" />
 
-I believe in the power of collaboration and community. If you are as excited about **machine learning**, **data science**, or simply want to explore **interesting projects**, don’t hesitate to reach out. Let’s connect and create something **amazing**! 🌌
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rifqiafr&theme=tokyo-night&hide_border=true&area=true" width="820" alt="activity graph" />
 
----
+</div>
 
-**Welcome to my world.**  
-Stay as long as you like.  
-Be curious. Create. Connect.
+<br>
 
----
+## 🌍 Connect With Me
 
-![Quote]![image](https://github.com/user-attachments/assets/5e50a0c9-2dec-4131-86e8-d37d3eb06055)
+<div align="center">
 
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rifqiafrnsyah/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrifqiaf/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rifqiafr)
+
+</div>
+
+<br>
+
+<div align="center">
+
+*Open to collaborating on web dev or ML projects — feel free to reach out.* ✨
+
+</div>
